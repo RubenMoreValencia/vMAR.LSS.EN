@@ -1,0 +1,98 @@
+lang	form	lemma	pos	flags	concept	relation
+en	evidence	evidence	1	0	evidence	
+en	improvement	improvement	1	0	improvement	
+en	process	process	1	0	process	
+en	processes	process	1	0	process	
+en	strategy	strategy	1	0	strategy	
+en	strategies	strategy	1	0	strategy	
+en	memory	memory	1	0	memory	
+en	learning	learning	1	0	learning	
+en	adjustment	adjustment	1	0	adjustment	
+en	error	error	1	0	error	
+en	errors	error	1	0	error	
+en	control	control	1	0	control	
+en	review	review	1	0	review	
+en	water	water	1	0	water	
+en	rain	rain	1	0	rain	
+en	soil	soil	1	0	soil	
+en	energy	energy	1	0	energy	
+en	students	student	1	0	student	
+en	student	student	1	0	student	
+en	concentration	concentration	1	0	concentration	
+en	risk	risk	1	0	risk	
+en	risks	risk	1	0	risk	
+en	quality	quality	1	0	quality	
+en	result	result	1	0	result	
+en	results	result	1	0	result	
+en	confirm	confirm	3	0		validation
+en	confirms	confirm	3	0		validation
+en	confirmed	confirm	3	0		validation
+en	reduce	reduce	3	0		reduction
+en	reduces	reduce	3	0		reduction
+en	reduced	reduce	3	0		reduction
+en	improve	improve	3	0		improvement
+en	improves	improve	3	0		improvement
+en	activate	activate	3	0		activation
+en	activates	activate	3	0		activation
+en	support	support	3	0		support
+en	supports	support	3	0		support
+en	affect	affect	3	0		influence
+en	affects	affect	3	0		influence
+en	show	show	3	0		evidence
+en	shows	show	3	0		evidence
+en	increase	increase	3	0		increment
+en	increases	increase	3	0		increment
+en	do	do	4	0		
+en	does	do	4	0		
+en	did	do	4	0		
+en	is	be	4	0		
+en	are	be	4	0		
+en	may	may	4	2		
+en	might	might	4	2		
+en	can	can	4	2		
+en	could	could	4	2		
+en	doesn't	do	4	1		
+en	didn't	do	4	1		
+en	can't	can	4	3		
+en	not	not	5	1		
+en	never	never	5	1		
+en	and	and	5	4		
+en	but	but	5	4		
+en	the	the	5	0		
+en	a	a	5	0		
+en	an	an	5	0		
+en	what	what	5	0		
+en	which	which	5	0		
+en	why	why	5	0		
+en	how	how	5	0		
+en	when	when	5	0		
+en	it	it	2	0		
+en	they	they	2	0		
+en	we	we	2	0		
+en	he	he	2	0		
+en	she	she	2	0		
+es	evidencia	evidencia	1	0	evidence	
+es	mejora	mejora	1	0	improvement	
+es	proceso	proceso	1	0	process	
+es	estrategia	estrategia	1	0	strategy	
+es	memoria	memoria	1	0	memory	
+es	ajuste	ajuste	1	0	adjustment	
+es	error	error	1	0	error	
+es	aprendizaje	aprendizaje	1	0	learning	
+es	control	control	1	0	control	
+es	agua	agua	1	0	water	
+es	riesgo	riesgo	1	0	risk	
+es	confirma	confirmar	3	0		validation
+es	reduce	reducir	3	0		reduction
+es	reducir	reducir	3	0		reduction
+es	activa	activar	3	0		activation
+es	muestra	mostrar	3	0		evidence
+es	no	no	5	1		
+es	puede	puede	5	2		
+es	y	y	5	4		
+es	pero	pero	5	4		
+es	la	la	5	0		
+es	el	el	5	0		
+es	qué	qué	5	0		
+es	por	por	5	0		
+es	cómo	cómo	5	0		

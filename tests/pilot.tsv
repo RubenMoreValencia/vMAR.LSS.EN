@@ -1,0 +1,23 @@
+id	lang	source	question	intent	relations	unresolved
+en01	en	Evidence confirms improvement.	What evidence confirms improvement?	evidence	evidence|validation|improvement|positive|asserted	0
+en02	en	Evidence does not confirm improvement.	What evidence is available?	evidence	evidence|validation|improvement|negative|asserted	0
+en03	en	Strategy may reduce errors.	How does strategy reduce errors?	process	strategy|reduction|error|positive|possible	0
+en04	en	Adjustment reduces error.	Why does adjustment reduce error?	causality	adjustment|reduction|error|positive|asserted	0
+en05	en	Memory supports learning.	When does memory support learning?	temporality	memory|support|learning|positive|asserted	0
+en06	en	The process improves quality.	What changes quality?	transformation	process|improvement|quality|positive|asserted	0
+en07	en	Evidence doesn't confirm improvement.	Does evidence confirm improvement?	verification	evidence|validation|improvement|negative|asserted	0
+en08	en	Rain can affect soil.	How does rain affect soil?	process	rain|influence|soil|positive|possible	0
+en09	en	Evidence confirms.	What does evidence confirm?	information		1
+en10	en	Evidence. Strategy confirms error.	What changes error?	transformation	strategy|validation|error|positive|asserted	0
+en11	en	Evidence confirms improvement but strategy reduces errors.	Why does strategy reduce errors?	causality	evidence|validation|improvement|positive|asserted;strategy|reduction|error|positive|asserted	0
+en12	en	Unknown confirms improvement.	What evidence is available?	evidence		1
+en13	en	Adjustment may reduce error.	How does adjustment reduce error?	process	adjustment|reduction|error|positive|possible	0
+en14	en	The strategy activates memory.	What activates memory?	information	strategy|activation|memory|positive|asserted	0
+es01	es	La evidencia confirma la mejora.	¿Qué evidencia confirma la mejora?	evidence	evidence|validation|improvement|positive|asserted	0
+es02	es	La evidencia no confirma la mejora.	¿Qué evidencia hay?	evidence	evidence|validation|improvement|negative|asserted	0
+es03	es	El ajuste puede reducir el error.	¿Cómo reduce el ajuste el error?	process	adjustment|reduction|error|positive|possible	0
+es04	es	El ajuste reduce el error.	¿Cómo se reduce el error?	process	adjustment|reduction|error|positive|asserted	0
+es05	es	La estrategia activa la memoria.	¿Qué activa la memoria?	information	strategy|activation|memory|positive|asserted	0
+es06	es	El control no reduce el error.	¿Por qué se reduce el error?	causality	control|reduction|error|negative|asserted	0
+es07	es	La evidencia confirma.	¿Qué evidencia hay?	evidence		1
+es08	es	La evidencia. La estrategia activa la memoria.	¿Cómo se activa la memoria?	process	strategy|activation|memory|positive|asserted	0

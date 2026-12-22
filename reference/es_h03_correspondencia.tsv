@@ -1,0 +1,26 @@
+form	h03_ids	source_match
+evidencia	P0303	surface
+mejora	P0339	surface
+proceso	P0311	surface
+estrategia	P0313	surface
+memoria	P0233	surface
+ajuste	P0285	surface
+error	P0319	surface
+aprendizaje	P0325	surface
+control	P0288	surface
+agua	P0001	surface
+riesgo		pilot_added
+confirma	P1007	surface
+reduce	P1011	surface
+reducir	P0648	surface
+activa	P0670	variant_V0264
+muestra	P0973	surface
+no	P0478	surface
+puede		pilot_added
+y	P0459	surface
+pero	P0461	surface
+la	P0498	surface
+el	P0497	surface
+qué		pilot_added
+por	P0473	surface
+cómo		pilot_added

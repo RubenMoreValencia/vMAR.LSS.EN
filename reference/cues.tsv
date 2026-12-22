@@ -1,0 +1,17 @@
+lang	phrase	intent	priority
+en	what evidence	evidence	30
+en	which evidence	evidence	30
+en	why	causality	20
+en	when	temporality	20
+en	how	process	20
+en	what changes	transformation	25
+en	what	information	10
+en	which	information	10
+en	does	verification	5
+en	did	verification	5
+es	qué evidencia	evidence	30
+es	que evidencia	evidence	30
+es	por qué	causality	20
+es	cómo	process	20
+es	qué	information	10
+es	que	information	10
