@@ -1,3 +1,5 @@
+> **Continuidad H21** · Consulta [el expediente de cierre](docs/CIERRE_H21.md). H20 aprobado por el investigador. H21 pendiente de aceptación local.
+
 # vMAR.LSS.EN
 
 [Español](README.md) · [English](README.en.md)
@@ -41,3 +43,8 @@ Desde la raíz, ejecuta los ejemplos con PYTHONPATH=python para habilitar las im
 ## Validación y publicación
 
 Consulta RELEASE_ID.json para el estado histórico y docs/VALIDACION_PUBLICACION.md para las comprobaciones actuales. Conserva los contratos y referencias R. Publica el contenido de esta carpeta como raíz del repositorio. Los commits y la publicación corresponden al propietario.
+
+
+## H19 · Coordinación
+
+`lss_en_analyze` produce el resultado compartido de Multilingue. Las firmas se pueden contrastar con el perfil ES o con la ruta española nativa usando la API de alineación de Multilingue. El vocabulario inglés sigue siendo un piloto curado.

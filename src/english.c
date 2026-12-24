@@ -50,3 +50,7 @@ static const lss_mlng_profile profile={
  entries,sizeof entries/sizeof entries[0],cues,sizeof cues/sizeof cues[0],LSS_MLNG_SVO,5,0
 };
 const lss_mlng_profile *lss_en_profile(void){return &profile;}
+
+lss_mlng_status lss_en_analyze(const char *id,const char *source,const char *question,lss_mlng_result **out){
+ return lss_mlng_analyze(lss_en_profile(),id,source,question,out);
+}
