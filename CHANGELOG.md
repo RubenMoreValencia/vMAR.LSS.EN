@@ -21,3 +21,7 @@
 - Corrige la definición CMake del ejecutable de evaluación inglés.
 - Comprueba la identidad de cada perfil antes del contraste Python y R.
 - Pasa las rutas de ambos ejecutables explícitamente al evaluador.
+
+## LSS-H22 · Candidato
+
+Se incorpora la evaluación contextual trazable y se documentan las limitaciones de la revisión Linux. La aceptación formal y la validación macOS/R quedan pendientes del investigador. Consulte docs/VALIDACION_H22.md.

@@ -1,0 +1,10 @@
+{
+  "contract": "H22",
+  "dependencies": [
+    {
+      "repository": "https://github.com/RubenMoreValencia/vMAR.LSS.Multilingue",
+      "baseline_commit": "a1b6ede4d16b57731c84a2204b90c5d7872ebd55",
+      "local_overlay": true
+    }
+  ]
+}

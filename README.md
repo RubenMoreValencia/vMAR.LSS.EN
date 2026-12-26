@@ -48,3 +48,7 @@ Consulta RELEASE_ID.json para el estado histórico y docs/VALIDACION_PUBLICACION
 ## H19 · Coordinación
 
 `lss_en_analyze` produce el resultado compartido de Multilingue. Las firmas se pueden contrastar con el perfil ES o con la ruta española nativa usando la API de alineación de Multilingue. El vocabulario inglés sigue siendo un piloto curado.
+
+## LSS-H22 · Candidato de validación
+
+La revisión H22 añade contratos contextuales compatibles con las interfaces existentes. Consulte [la validación](docs/VALIDACION_H22.md) para el alcance y las limitaciones.
